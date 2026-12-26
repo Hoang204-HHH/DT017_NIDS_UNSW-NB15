@@ -1,0 +1,45 @@
+﻿Ký hiệu,Nội dung,Tệp
+Bảng 1,Các hướng nghiên cứu và căn cứ lựa chọn phương pháp,tables/bang_01.csv
+Bảng 2,Vai trò của bốn bộ dữ liệu phát hiện xâm nhập,tables/bang_02.csv
+Bảng 3,Tám điểm cần làm rõ khi tái lập nghiên cứu của Ali,tables/bang_03.csv
+Bảng 4,Tiêu chí đánh giá quy trình và kết quả,tables/bang_04.csv
+Bảng 5,Tệp dữ liệu và dấu kiểm tra SHA-256,tables/bang_05.csv
+Bảng 6,Số bản ghi theo lớp trong hai tệp UNSW-NB15,tables/bang_06.csv
+Bảng 7,Véc-tơ đặc trưng mang nhiều nhãn sau làm sạch,tables/bang_07.csv
+Bảng 8,Cấu hình của ba mô hình chính và năm mô hình đối chứng,tables/bang_08.csv
+Bảng 9,Các nhóm thí nghiệm và mục đích đối chiếu,tables/bang_09.csv
+Bảng 10,Các mô-đun và sản phẩm có thể kiểm tra,tables/bang_10.csv
+Bảng 11,Kết quả mười lớp trên 55.945 bản ghi kiểm tra,tables/bang_11.csv
+Bảng 12,Tám mô hình ở cấu hình không trọng số,tables/bang_12.csv
+Bảng 13,Recall từng lớp và trung bình bốn lớp hiếm,tables/bang_13.csv
+Bảng 14,AUPRC cho phân loại đa lớp và cảnh báo nhị phân,tables/bang_14.csv
+Bảng 15,Sai số theo nhóm lưu lượng của XGBoost gốc ở seed 11,tables/bang_15.csv
+Bảng 16,Hiệu giữa các cấu hình trên cùng bản ghi kiểm tra,tables/bang_16.csv
+Bảng 17,Đánh đổi giữa recall lớp hiếm và khả năng nhận diện Normal,tables/bang_17.csv
+Bảng 18,Sai số hiệu chuẩn trung bình qua năm seed,tables/bang_18.csv
+Bảng 19,Cảnh báo nhị phân theo ngưỡng riêng của từng cấu hình,tables/bang_19.csv
+Bảng 20,Ba giao thức trên hai tệp chia sẵn của UNSW-NB15,tables/bang_20.csv
+Bảng 21,Bốn thiết lập nhị phân và mốc công bố của Ali,tables/bang_21.csv
+Bảng 22,Ánh xạ giữa nghiên cứu của Ali và thực nghiệm DT017,tables/bang_22.csv
+Bảng 23,Kiểm tra độc lập trên TON_IoT qua ba seed,tables/bang_23.csv
+Bảng 24,Ảnh hưởng của việc bỏ TTL trên tập con chưa gặp,tables/bang_24.csv
+Bảng 25,Khả năng nhận biết tập xuất xứ của bản ghi,tables/bang_25.csv
+Bảng 26,Chi phí trên CPU và thông lượng theo lô 1.024 bản ghi,tables/bang_26.csv
+Bảng 27,Đối chiếu sáu tiêu chí đã đặt ra,tables/bang_27.csv
+Bảng 28,"Trích kết quả demo XGBoost gốc với τ* = 0,536",tables/bang_28.csv
+Bảng 29,Số cảnh báo ước tính của XGBoost gốc trên 10.000 luồng mạng,tables/bang_29.csv
+Hình 1,Phân bố mười lớp trước và sau xử lý trên thang logarit,figures/fig_class_distribution.png
+Hình 2,"Các bước làm sạch, tách nhóm và khóa ngưỡng cảnh báo",figures/fig_pipeline.png
+Hình 3,"Tiền xử lý, ba mô hình độc lập và hai quyết định đầu ra",figures/fig_architecture.png
+Hình 4,Macro-F1 và ROC-AUC của sáu cấu hình qua năm seed,figures/fig_seed_stability.png
+Hình 5,Thứ hạng theo macro-F1 và Accuracy của tám mô hình,figures/fig_reference_models.png
+Hình 6,Đường ROC theo từng lớp của ba mô hình gốc ở seed 11,figures/fig_roc_per_class.png
+Hình 7,Precision–recall của cảnh báo và AUPRC theo họ lưu lượng,figures/fig_pr.png
+Hình 8,Ma trận nhầm lẫn chuẩn hóa theo hàng của ba mô hình gốc,figures/fig_confusion_base.png
+Hình 9,Mức thay đổi recall khi áp dụng trọng số lớp,figures/fig_weight_tradeoff.png
+Hình 10,"Độ tin cậy và tỷ lệ đúng trước, sau hiệu chuẩn nhiệt độ",figures/fig_reliability.png
+Hình 11,Lợi ích ròng của cảnh báo theo ngưỡng xác suất,figures/fig_decision_curve.png
+Hình 12,Biến động điểm số giữa ba cách chuẩn bị hai tệp chính,figures/fig_protocols.png
+Hình 13,Accuracy và F1 của lớp tấn công trên bộ UNSW-NB15 đầy đủ,figures/fig_fulldata.png
+Hình 14,Mức giảm macro-F1 khi hoán vị từng đặc trưng trên mẫu test,figures/fig_importance.png
+Hình 15,Thời gian huấn luyện và suy luận của ba cấu hình gốc,figures/fig_cost.png

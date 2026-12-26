@@ -1,0 +1,3 @@
+split,rows,distinct,conflicting_vectors,conflicting_rows,accuracy_upper_bound
+train,106018,99738,1536,7816,0.9407647757927899
+test,55945,53946,575,2574,0.9642684779694343

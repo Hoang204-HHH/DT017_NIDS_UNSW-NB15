@@ -1,0 +1,68 @@
+# DT017 - Baseline NIDS đa lớp trên UNSW-NB15
+# Mọi lựa chọn dưới đây được chốt TRƯỚC khi nhìn tập test.
+
+project: DT017
+seeds: [11, 22, 33, 44, 55]          # mỗi seed = một lần chia train/validation + một lần khởi tạo mô hình
+primary_seed: 11                     # seed dùng cho mô hình demo, ma trận nhầm lẫn minh họa và kiểm định ghép cặp
+
+data:
+  raw_dir: data/raw
+  train_file: UNSW_NB15_training-set.csv
+  test_file: UNSW_NB15_testing-set.csv
+  target: attack_cat
+  forbidden_features: [id, label, attack_cat]   # id = thứ tự dòng (lộ lớp); label = nhãn nhị phân (lộ đáp án)
+  categorical: [proto, service, state]
+  deduplicate: true                  # bỏ bản ghi trùng (đặc trưng + nhãn) trong từng tập
+  remove_cross_split_overlap: true   # bỏ khỏi TRAIN mọi vector đặc trưng xuất hiện trong TEST
+  val_fraction: 0.2                  # validation tách từ train, theo nhóm vector đặc trưng + phân tầng theo lớp
+
+preprocess:
+  signed_log1p: true                 # nén đuôi dài của byte/tải/tốc độ; học thống kê chỉ trên phần train
+  min_category_frequency: 20         # giá trị hiếm của proto/service/state gộp vào nhóm "infrequent"
+
+models:
+  lr:
+    C: 1.0
+    max_iter: 2000
+  rf:
+    n_estimators: 200
+    min_samples_leaf: 2
+    max_features: sqrt
+  xgb:
+    n_estimators: 400
+    learning_rate: 0.1
+    max_depth: 8
+    subsample: 0.8
+    colsample_bytree: 0.8
+    min_child_weight: 1
+
+# Ma trận thí nghiệm chính: 3 mô hình x 2 chế độ trọng số lớp x 5 seed = 30 lần chạy
+# Mô hình đối chứng (các họ mô hình trong Bảng 4 của bài báo nền); chạy với --tag ref, chỉ biến thể gốc.
+reference_models:
+  dt: {criterion: entropy, min_samples_leaf: 2}
+  nb: {var_smoothing: 1.0e-9}
+  knn: {n_neighbors: 5}
+  ada: {n_estimators: 200, learning_rate: 0.5, max_depth: 3}
+  mlp: {hidden_layer_sizes: [128, 64], alpha: 0.0001, max_iter: 200}
+variants:
+  - {name: base,     class_weight: null}
+  - {name: weighted, class_weight: balanced}
+
+calibration:
+  method: temperature                # học T trên validation; không đổi nhãn dự đoán
+  ece_bins: 15
+
+alert:
+  rule: "p_attack = 1 - P(Normal) >= tau"
+  threshold_criterion: youden        # tau* chọn trên validation, khóa trước khi chấm test
+
+evaluation:
+  bootstrap_resamples: 2000
+  bootstrap_seed: 2026
+  latency:
+    threads: 1                       # mô phỏng thiết bị biên một lõi
+    single_flow_repeats: 300
+    batch_size: 1024
+
+n_jobs: 8                            # số luồng khi HUẤN LUYỆN (không ảnh hưởng kết quả với seed cố định)
+results_dir: results

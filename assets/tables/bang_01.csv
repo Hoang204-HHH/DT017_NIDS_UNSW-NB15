@@ -1,0 +1,11 @@
+﻿Công trình,Dữ liệu và cách tiếp cận,Kết quả hoặc ý nghĩa đối với DT017
+Ali [1],Học liên kết để phát hiện tấn công trên UNSW-NB15.,"Accuracy 99,98% của RF là mốc đối chiếu cho bài toán nhị phân."
+Moustafa và Slay [2],Xây dựng bộ dữ liệu UNSW-NB15 từ lưu lượng mạng.,Dùng nhãn họ tấn công để phân biệt chín nhóm và lưu lượng bình thường.
+Moustafa và Slay [3],So sánh đặc tính thống kê của UNSW-NB15 và KDD99.,Xem xét phân bố lớp trước khi so sánh độ chính xác.
+Moustafa và cộng sự [4],Dùng mô hình hỗn hợp Dirichlet hữu hạn để phát hiện xâm nhập.,Phân biệt việc phát hiện bất thường với việc xác định tên họ tấn công.
+Moustafa và cộng sự [5],Phát hiện bất thường bằng ước lượng diện tích hình thang.,Đánh giá khả năng phát hiện và tỷ lệ báo động giả tại cùng một ngưỡng.
+Sarhan và cộng sự [6],Biểu diễn lưu lượng mạng bằng đặc trưng NetFlow.,Nêu rõ phiên bản dữ liệu và tập đặc trưng dùng trong từng thí nghiệm.
+Chen và Guestrin [7],Xây dựng XGBoost bằng cách bổ sung cây theo từng vòng.,So sánh tăng cường gradient với rừng ngẫu nhiên và hồi quy logistic.
+Moustafa [8],Xây dựng dữ liệu mạng TON_IoT để đánh giá hệ thống tại biên.,Huấn luyện lại ba mô hình trên một bộ dữ liệu mạng khác.
+Booij và cộng sự [9],Phân tích sự khác biệt về đặc trưng và loại tấn công giữa các bộ dữ liệu IoT.,Giữ hệ nhãn riêng của từng bộ khi tính macro-F1.
+Ashraf và cộng sự [10],Phát hiện botnet trong môi trường IoT bằng học thống kê.,Giới hạn kết luận theo loại lưu lượng và nhóm tấn công đã kiểm tra.

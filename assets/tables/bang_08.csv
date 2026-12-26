@@ -1,0 +1,7 @@
+﻿Mô hình,Thông số cố định
+Logistic Regression,"C = 1, phạt L2, bộ tối ưu L-BFGS, tối đa 2.000 vòng."
+Random Forest,"200 cây, ít nhất hai mẫu mỗi lá, xét khoảng √p đặc trưng tại mỗi nút với p là số chiều sau biến đổi."
+XGBoost,"400 vòng, độ sâu tối đa 8, tốc độ học 0,1. Tỷ lệ lấy mẫu dòng và cột đều bằng 0,8. Phương pháp hist."
+Cây quyết định và NB,"Cây dùng entropy, tối thiểu hai mẫu mỗi lá. Gaussian Naive Bayes có var_smoothing bằng 10⁻⁹."
+k-NN và AdaBoost,"Năm láng giềng gần nhất. AdaBoost dùng 200 cây sâu tối đa 3, tốc độ học 0,5."
+MLP,"Hai tầng ẩn 128 và 64 nút, α = 0,0001, dừng sớm, tối đa 200 vòng."

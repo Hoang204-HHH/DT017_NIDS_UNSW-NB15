@@ -1,0 +1,7 @@
+﻿Nhóm,Số mẫu,Accuracy,Tấn công bị gán Normal
+Giao thức TCP,40.559,"0,776","6,45%"
+Giao thức UDP,12.541,"0,780","4,79%"
+Ngoài TCP và UDP,2.845,"0,275","0,16%"
+Dịch vụ DNS,6.091,"0,996","0,00%"
+Dịch vụ HTTP,7.930,"0,761","1,07%"
+Không rõ dịch vụ,37.027,"0,690","8,77%"

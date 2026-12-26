@@ -1,0 +1,7 @@
+﻿Nội dung trong Ali (2025),Bằng chứng từ DT017,Phạm vi kết luận
+"Bảng 4 ghi RF đạt Accuracy 99,98%.","A đạt 99,45%, B đạt 99,33%, C đạt 98,84% và D đạt 98,53%.",Chưa lặp lại được mốc công bố ở cả bốn thiết lập.
+Bảng 3 nêu tỷ lệ phát hiện theo họ tấn công.,"Ở A, bảy trong chín họ có DR từ 99%. Fuzzers đạt 72,3% và Analysis đạt 86,9%.",Phát hiện là tấn công khác với dự đoán đúng tên họ.
+"Bảng 4 có KNN, C4.5, mạng nơ-ron, Naive Bayes và AdaBoost.","Năm đối chứng được chạy trên bài toán mười lớp, cùng phần fit của ba seed.",So sánh trong phạm vi DT017. Khác nhãn đích và cấu hình.
+Học liên kết và cơ chế bảo vệ riêng tư.,"Tập trung hóa dữ liệu, học trên một máy.",Chưa đo chi phí truyền hay khả năng bảo vệ riêng tư.
+Giải thích dự đoán bằng SHAP.,Hoán vị từng cột để đo thay đổi macro-F1.,"Đo mức phụ thuộc tổng thể của mô hình, chưa giải thích từng dự đoán bằng SHAP."
+Hiệu quả phát hiện ở biên.,"Đo độ trễ, thông lượng, hiệu chuẩn và cảnh báo nhầm.","Đo trên CPU máy cá nhân, chưa có thiết bị biên thực."

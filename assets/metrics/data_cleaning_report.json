@@ -1,0 +1,77 @@
+{
+  "raw_rows": {
+    "train": 175341,
+    "test": 82332
+  },
+  "missing_cells": {
+    "train": 0,
+    "test": 0
+  },
+  "duplicate_rows_removed": {
+    "train": 67601,
+    "test": 26387
+  },
+  "conflicting_feature_vectors": {
+    "train": 1772,
+    "test": 575
+  },
+  "cross_overlap_unique_vectors": 1302,
+  "cross_overlap_train_rows_removed": 1722,
+  "raw_test_rows_seen_in_raw_train": 8541,
+  "final_rows": {
+    "train": 106018,
+    "test": 55945
+  },
+  "class_counts_raw": {
+    "train": {
+      "Normal": 56000,
+      "Generic": 40000,
+      "Exploits": 33393,
+      "Fuzzers": 18184,
+      "DoS": 12264,
+      "Reconnaissance": 10491,
+      "Analysis": 2000,
+      "Backdoor": 1746,
+      "Shellcode": 1133,
+      "Worms": 130
+    },
+    "test": {
+      "Normal": 37000,
+      "Generic": 18871,
+      "Exploits": 11132,
+      "Fuzzers": 6062,
+      "DoS": 4089,
+      "Reconnaissance": 3496,
+      "Analysis": 677,
+      "Backdoor": 583,
+      "Shellcode": 378,
+      "Worms": 44
+    }
+  },
+  "class_counts_final": {
+    "train": {
+      "Normal": 51496,
+      "Generic": 3936,
+      "Exploits": 19782,
+      "Fuzzers": 15805,
+      "DoS": 3759,
+      "Reconnaissance": 7248,
+      "Analysis": 1483,
+      "Backdoor": 1309,
+      "Shellcode": 1074,
+      "Worms": 126
+    },
+    "test": {
+      "Normal": 34206,
+      "Generic": 3657,
+      "Exploits": 7609,
+      "Fuzzers": 4838,
+      "DoS": 1718,
+      "Reconnaissance": 2703,
+      "Analysis": 446,
+      "Backdoor": 346,
+      "Shellcode": 378,
+      "Worms": 44
+    }
+  }
+}

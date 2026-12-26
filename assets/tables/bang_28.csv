@@ -1,0 +1,4 @@
+﻿Chỉ số dòng,Nhãn thật,Dự đoán,Tin cậy,P(tấn công),Cảnh báo
+75179,Normal,Normal,"0,998","0,002",Không
+56735,Backdoor,Fuzzers,"0,193","0,999",Có
+73423,Normal,Fuzzers,"0,901","0,970",Có

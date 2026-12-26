@@ -1,0 +1,12 @@
+comparison,class,n_a,n_b,domain_auc,top_features,domain_auc_fit_vs_val
+fit vs validation (mốc),tất cả,84715,21303,0.5347017219796899,sload (0.061); dur (0.058); rate (0.057); sinpkt (0.056); dtcpb (0.050),
+train vs test,tất cả,106018,55945,0.8379686972222222,ct_dst_src_ltm (0.069); sinpkt (0.058); sbytes (0.055); ackdat (0.053); dbytes (0.043),
+train vs test,Normal,51496,34206,0.9092830838888889,ackdat (0.072); ct_dst_src_ltm (0.071); sinpkt (0.063); dmean (0.052); dbytes (0.052),0.4902806542994043
+train vs test,Generic,3936,3657,0.8547281524907128,ct_dst_src_ltm (0.143); ct_dst_sport_ltm (0.134); ct_srv_src (0.093); ct_srv_dst (0.079); ct_dst_ltm (0.074),0.5129594588469906
+train vs test,Exploits,19782,7609,0.6806472485962413,synack (0.052); tcprtt (0.050); ackdat (0.049); dur (0.048); sload (0.048),0.4974159295455763
+train vs test,Fuzzers,15805,4838,0.9336212487374875,ct_dst_src_ltm (0.345); ct_srv_dst (0.120); ct_srv_src (0.076); dur (0.036); rate (0.033),0.491785371840717
+train vs test,DoS,3759,1718,0.7015311486812713,ct_src_ltm (0.066); ct_srv_src (0.056); ct_dst_src_ltm (0.053); ct_srv_dst (0.051); rate (0.050),0.5084559974945193
+train vs test,Reconnaissance,7248,2703,0.6953541574278926,ct_src_ltm (0.080); sinpkt (0.064); sload (0.064); dur (0.063); rate (0.059),0.5091604022380682
+train vs test,Analysis,1483,446,0.9477168749565328,ct_dst_src_ltm (0.146); ct_srv_dst (0.145); ct_srv_src (0.134); ct_src_ltm (0.091); ct_dst_sport_ltm (0.048),0.5053202662960928
+train vs test,Backdoor,1309,346,0.9011997862728907,ct_srv_dst (0.199); ct_srv_src (0.179); ct_dst_src_ltm (0.149); ct_dst_sport_ltm (0.070); ct_src_ltm (0.061),
+train vs test,Shellcode,1074,378,0.5720049658597145,sload (0.094); sinpkt (0.084); rate (0.081); dur (0.078); sbytes (0.073),

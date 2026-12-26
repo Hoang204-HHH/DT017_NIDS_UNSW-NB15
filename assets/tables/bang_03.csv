@@ -1,0 +1,9 @@
+﻿STT,Thông tin cần đối chiếu,Cách xử lý trong DT017
+1,Quy tắc phân chia và mức trùng giữa hai tập chưa đủ để dựng lại từng dòng.,"So sánh phép chia sẵn, gộp rồi chia lại và chia theo thời gian."
+2,Phần mô tả đặc trưng đề cập IP và cổng.,Tách riêng thiết lập có định danh và thiết lập loại định danh.
+3,Điểm nhị phân chưa phản ánh việc gọi đúng tên từng họ tấn công.,Tách RF nhị phân khỏi ba bộ phân loại mười lớp.
+4,Chưa rõ tập dữ liệu dùng để học các thống kê tiền xử lý.,Chỉ học các thống kê trên phần dùng để khớp mô hình.
+5,Công thức tổng hợp tham số chưa đủ để dựng lại cách ghép các rừng cây.,"Giới hạn ở mô hình tập trung, chưa đánh giá chi phí truyền."
+6,Thiếu thông tin để tái tạo mức nhiễu và ngân sách riêng tư.,Không suy diễn bảo đảm riêng tư từ kết quả phân loại.
+7,Một mức điểm chưa cho biết độ phân tán và chi phí suy luận.,"Đo nhiều seed, khoảng tin cậy và độ trễ trên CPU."
+8,F1 của RF cao hơn cả precision và recall trong cùng hàng.,"Tính lại từ số đếm, nêu rõ lớp dương và cách lấy trung bình."

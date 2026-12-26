@@ -1,0 +1,5 @@
+﻿Bộ dữ liệu,Đặc điểm,Cách sử dụng
+KDD99,Bộ dữ liệu được so sánh với UNSW-NB15 trong nghiên cứu [3].,Tham khảo sự khác biệt về phân bố dữ liệu.
+UNSW-NB15,Lưu lượng bình thường và chín họ tấn công [2].,"Bộ chính, gồm hai tệp chia sẵn và bốn tệp đầy đủ."
+NF-UNSW-NB15,Phiên bản NetFlow của lưu lượng UNSW-NB15 [6].,"Tham khảo cách biểu diễn luồng, không gộp với bộ chính."
+TON_IoT,"Dữ liệu mạng trong môi trường IoT [8], [9].",Huấn luyện và đánh giá độc lập trên tệp mạng.

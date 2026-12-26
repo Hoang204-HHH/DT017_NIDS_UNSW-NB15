@@ -1,0 +1,49 @@
+{
+  "raw_rows": 211043,
+  "columns": 44,
+  "final_rows": 93676,
+  "duplicate_rows_removed": 117367,
+  "duplicate_share": 0.5561283719431585,
+  "conflicting_feature_vectors": 169,
+  "n_features": 33,
+  "n_numeric": 10,
+  "n_categorical": 23,
+  "dropped_identifiers": [
+    "src_ip",
+    "src_port",
+    "dst_ip",
+    "dst_port"
+  ],
+  "dropped_testbed_strings": [
+    "dns_query",
+    "ssl_subject",
+    "ssl_issuer",
+    "http_uri",
+    "http_user_agent"
+  ],
+  "class_counts_raw": {
+    "normal": 50000,
+    "scanning": 20000,
+    "dos": 20000,
+    "ddos": 20000,
+    "injection": 20000,
+    "password": 20000,
+    "xss": 20000,
+    "backdoor": 20000,
+    "ransomware": 20000,
+    "mitm": 1043
+  },
+  "class_counts_final": {
+    "normal": 23671,
+    "scanning": 4493,
+    "dos": 6448,
+    "ddos": 11962,
+    "injection": 19849,
+    "password": 15248,
+    "xss": 8740,
+    "backdoor": 1966,
+    "ransomware": 260,
+    "mitm": 1039
+  },
+  "distinct_src_ip": 51
+}

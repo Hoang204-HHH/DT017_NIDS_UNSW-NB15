@@ -1,0 +1,12 @@
+﻿Hai tập được so sánh,Lớp,Số dòng A,Số dòng B,AUC nguồn
+Fit và xác thực,tất cả,84.715,21.303,"0,535"
+Train và test,tất cả,106.018,55.945,"0,838"
+Train và test,Analysis,1.483,446,"0,948"
+Train và test,Fuzzers,15.805,4.838,"0,934"
+Train và test,Normal,51.496,34.206,"0,909"
+Train và test,Backdoor,1.309,346,"0,901"
+Train và test,Generic,3.936,3.657,"0,855"
+Train và test,DoS,3.759,1.718,"0,702"
+Train và test,Reconnaissance,7.248,2.703,"0,695"
+Train và test,Exploits,19.782,7.609,"0,681"
+Train và test,Shellcode,1.074,378,"0,572"

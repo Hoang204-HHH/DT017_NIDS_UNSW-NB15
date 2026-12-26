@@ -1,0 +1,10 @@
+a,b,seed,a_only_correct,b_only_correct,p_value
+Random Forest (gốc),Logistic Regression (gốc),11,6088,2410,0.0
+XGBoost (gốc),Logistic Regression (gốc),11,6393,2653,0.0
+XGBoost (gốc),Random Forest (gốc),11,2228,2166,0.35745019208805595
+Random Forest (có trọng số lớp),Logistic Regression (có trọng số lớp),11,7758,1035,0.0
+XGBoost (có trọng số lớp),Logistic Regression (có trọng số lớp),11,6632,980,0.0
+XGBoost (có trọng số lớp),Random Forest (có trọng số lớp),11,1481,2552,1.9280655808320318e-64
+Logistic Regression (có trọng số lớp),Logistic Regression (gốc),11,1692,7377,0.0
+Random Forest (có trọng số lớp),Random Forest (gốc),11,1130,3770,0.0
+XGBoost (có trọng số lớp),XGBoost (gốc),11,1455,5228,0.0

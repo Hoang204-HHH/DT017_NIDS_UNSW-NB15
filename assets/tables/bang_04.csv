@@ -1,0 +1,7 @@
+﻿Mã,Điều kiện kiểm tra
+C1,"Không có véc-tơ 42 đặc trưng chung giữa các phần học, xác thực và kiểm tra trong thí nghiệm chính."
+C2,"Độ lệch chuẩn macro-F1 qua năm seed không vượt quá 0,01."
+C3,Khoảng tin cậy 95% của hiệu macro-F1 giữa từng mô hình cây và hồi quy logistic nằm hoàn toàn trên 0.
+C4,Khoảng tin cậy 95% của mức tăng recall trung bình bốn lớp hiếm nằm trên 0. Báo cáo riêng biến động tỷ lệ báo động giả.
+C5,Trung vị thời gian dự đoán một luồng mạng không quá 50 ms.
+C6,"Với cùng dữ liệu, cấu hình và seed, lần chạy lại cho điểm số nhất quán."

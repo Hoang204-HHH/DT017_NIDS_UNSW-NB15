@@ -1,0 +1,7 @@
+﻿Mã,Kết quả kiểm tra,Đánh giá
+C1,Không có véc-tơ 42 cột chung trong ba phần của 30 lượt chính.,Đạt
+C2,"Độ lệch chuẩn lớn nhất là 0,0061, thuộc RF có trọng số.",Đạt
+C3,"Cận dưới của hiệu macro-F1 so với LR là 0,065 cho RF và 0,118 cho XGBoost.",Đạt
+C4,"Cận dưới mức tăng recall hiếm đạt 0,395 cho LR, 0,303 cho RF và 0,283 cho XGBoost. FAR đều tăng.",Đạt
+C5,"Trung vị cao nhất trong bảng chi phí là 6,10 ms.",Đạt
+C6,"18 lượt đo lại khớp macro-F1. Tải mới dữ liệu và học lại XGBoost gốc ở seed 11 cho cùng macro-F1 0,531900.",Đạt ở phạm vi đã thử

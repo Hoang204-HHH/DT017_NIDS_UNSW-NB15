@@ -1,0 +1,5 @@
+﻿Tệp,Vai trò,MiB,12 ký tự đầu
+UNSW_NB15_training-set.csv,Huấn luyện và xác thực,"30,8",bec7dd5ec88d
+UNSW_NB15_testing-set.csv,Kiểm tra độc lập theo phân hoạch,"14,7",734fe6642edf
+UNSW-NB15_1.csv đến UNSW-NB15_4.csv,"Bộ đầy đủ, RF nhị phân","559,2",7d851bbeabd2 (tệp 1)
+train_test_network.csv,Dữ liệu mạng TON_IoT,"28,5",26ddc513552d

@@ -1,0 +1,7 @@
+﻿Thành phần,Chức năng,Dấu vết đầu ra
+download_data.py,Tải dữ liệu và đối chiếu SHA-256.,Manifest ghi thời điểm tải và kích thước tệp.
+"data.py, features.py","Kiểm tra cột, loại trùng, tách nhóm và tiền xử lý.",Số dòng từng lớp và giao nhau giữa các tập.
+"models.py, experiment.py","Tạo mô hình, học, dự đoán và đo chi phí.","result.json, preds.npz và mô hình của seed chính."
+"calibration.py, metrics.py","Học nhiệt độ, chọn ngưỡng và tính chỉ số.","Điểm theo lớp, ma trận nhầm lẫn và số cảnh báo."
+"aggregate.py, curves.py, audit.py","Tổng hợp, bootstrap, kiểm tra các véc-tơ trùng sau khi bỏ TTL.","Bảng CSV, khoảng tin cậy và tập con chưa gặp."
+"figures.py, demo.py",Vẽ biểu đồ và phân loại mẫu bằng mô hình đã lưu.,Tệp PNG và bảng dự đoán trên dòng lệnh.

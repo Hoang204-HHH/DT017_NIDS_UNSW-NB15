@@ -1,0 +1,7 @@
+﻿Nhóm,Thiết kế,Đại lượng cần kiểm tra
+Chính,3 × 2 × 5 = 30 lượt,"Macro-F1, recall, xếp hạng và hiệu chuẩn."
+Đối chứng,5 mô hình × 3 seed = 15 lượt,Vị trí của ba mô hình chính so với các họ khác.
+Loại TTL,3 mô hình × 3 seed = 9 lượt,Độ nhạy với nhóm đặc trưng thời gian sống.
+Đo chi phí,3 × 2 × 3 = 18 lượt,"Độ trễ từng dòng, thông lượng theo lô và bộ nhớ."
+Giao thức,"Ba cách chia hai tệp, bốn cách dùng bộ đầy đủ","Mức thay đổi khi đổi cách chia, định danh và xử lý trùng."
+TON_IoT,"3 seed, 6 cấu hình và 1 đối chứng RF mỗi seed",Tính nhất quán khi huấn luyện lại trên dữ liệu khác.
